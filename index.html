@@ -1,21 +1,70 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"
-    />
-    <meta name="mobile-web-app-capable" content="yes" />
-    <meta name="apple-mobile-web-app-capable" content="yes" />
-    <meta name="theme-color" content="#181916" />
-    <link rel="icon" href="data:," />
-    <title>Street Legends • Riverside</title>
-    <script type="module" crossorigin src="./assets/index-BOurtWLl.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-CT_mONX3.css">
-  </head>
-  <body style="margin: 0; background: #161816; color: #fff">
-    <canvas id="court" aria-label="Riverside basketball court"></canvas>
-    <main id="ui">Loading Riverside…</main>
-  </body>
-</html>
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+<meta name="mobile-web-app-capable" content="yes"/>
+<meta name="apple-mobile-web-app-capable" content="yes"/>
+<meta name="theme-color" content="#0b0918"/>
+<meta name="description" content="Play Street Legends basketball and DEEPWATER fishing in Nova Arcade on desktop or tablet."/>
+<link rel="icon" href="./nova/nova-CjUu6PhU.svg" />
+<title>Nova Arcade</title>
+  <script type="module" crossorigin src="./nova/index-B7tdZplL.js"></script>
+  <link rel="stylesheet" crossorigin href="./nova/index-CU01ujQn.css">
+</head>
+<body style="margin:0;background:#090918">
+<div id="universe" aria-hidden="true">
+<canvas id="sky"></canvas><div class="grid"></div>
+</div>
+<div id="lobby">
+<header>
+  <div class="brand"><img src="data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2048%2040'%3e%3cdefs%3e%3clinearGradient%20id='v'%20x2='0'%20y2='1'%3e%3cstop%20stop-color='%23d7bdff'/%3e%3cstop%20offset='.56'%20stop-color='%23b08aff'/%3e%3cstop%20offset='1'%20stop-color='%238962ff'/%3e%3c/linearGradient%3e%3c/defs%3e%3cpath%20fill='url(%23v)'%20d='M8%202h5v5H8zm27%200h5v5h-5zM13%207h5v5h12V7h5v5h5v5h5v5h3v12h-5v-7h-4v7H9v-7H5v7H0V22h3v-5h5v-5h5zm0%2027v5H6v-5zm22%200h7v5h-7z'/%3e%3cpath%20fill='%2314112d'%20d='M13%2020h6v7h-6zm16%200h6v7h-6z'/%3e%3c/svg%3e" alt=""/><span>NOVA <b>ARCADE</b></span></div>
+  <nav aria-label="Arcade options">
+    <button id="share" title="Play on another device" aria-label="Play on another device"></button>
+    <button id="sound" title="Mute menu sounds" aria-label="Mute menu sounds"></button>
+    <button id="fullscreen" title="Enter fullscreen" aria-label="Enter fullscreen"></button>
+  </nav>
+</header>
+<main>
+  <h1><i></i>Choose your game<i></i></h1>
+  <section class="shelf" aria-label="Games">
+    <button class="cover street" data-game="street-legends" aria-label="Play Street Legends">
+      <img alt="" draggable="false" src="./nova/street-AJc5NuxA.webp" fetchpriority="high"/>
+      <span class="meta"><span class="genre"><span id="ball"></span>Basketball</span><strong>Street Legends</strong></span>
+      <span class="play"></span>
+    </button>
+    <button class="cover ocean" data-game="deepwater" aria-label="Play Deepwater">
+      <img alt="" draggable="false" src="./nova/deepwater-Dh1C31Zn.webp" fetchpriority="high"/>
+      <span class="meta"><span class="genre"><span id="waves"></span>Fishing adventure</span><strong>Deepwater</strong></span>
+      <span class="play"></span>
+    </button>
+  </section>
+</main>
+<footer>
+  <div class="keys"><span id="arrows"></span> Select <i></i> <kbd>Enter</kbd> Play</div>
+  <div class="touch" id="tap">Tap a game to play</div>
+</footer>
+</div>
+<div id="stage" hidden></div>
+<div id="curtain" hidden>
+  <div class="art"></div>
+  <div class="loader" aria-live="polite">
+    <div class="orbit"><img src="data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2048%2040'%3e%3cdefs%3e%3clinearGradient%20id='v'%20x2='0'%20y2='1'%3e%3cstop%20stop-color='%23d7bdff'/%3e%3cstop%20offset='.56'%20stop-color='%23b08aff'/%3e%3cstop%20offset='1'%20stop-color='%238962ff'/%3e%3c/linearGradient%3e%3c/defs%3e%3cpath%20fill='url(%23v)'%20d='M8%202h5v5H8zm27%200h5v5h-5zM13%207h5v5h12V7h5v5h5v5h5v5h3v12h-5v-7h-4v7H9v-7H5v7H0V22h3v-5h5v-5h5zm0%2027v5H6v-5zm22%200h7v5h-7z'/%3e%3cpath%20fill='%2314112d'%20d='M13%2020h6v7h-6zm16%200h6v7h-6z'/%3e%3c/svg%3e" alt=""/></div>
+    <div class="label" id="phase">Loading</div>
+    <strong id="title"></strong>
+    <div class="progress"><i></i></div>
+    <div id="failure" hidden>
+      <p>Check your connection and make sure WebGL is available.</p>
+      <button id="retry">Try again</button>
+    </div>
+  </div>
+  <button id="cancel">Back to arcade</button>
+</div>
+<dialog id="scan">
+  <button class="close" aria-label="Close"></button>
+  <h2>Play on another device</h2>
+  <p>Scan to open Nova Arcade. Saves stay on this device.</p>
+  <div class="qr"></div>
+  <button id="copy">Copy link</button>
+</dialog>
+</body></html>
