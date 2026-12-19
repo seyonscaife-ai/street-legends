@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 85" fill="#e9c57a">
+<defs>
+<g id="branch">
+<path d="M118 73Q82 80 40 43Q81 82 118 74M106 75Q74 74 67 53Q80 71 106 73"/>
+<path d="M63 61Q53 40 32 38Q44 53 63 61M75 67Q61 53 41 58Q56 66 75 67M82 70Q70 62 67 43Q80 50 82 70M95 74Q78 64 59 72Q78 78 95 74M100 73Q86 66 85 54Q98 59 100 73M105 74Q102 59 92 51Q92 66 105 74"/>
+<path d="M26 34L30 36L28 32L22 31Z"/><circle cx="53" cy="41" r="1.8"/><circle cx="82" cy="39" r="1.35"/>
+<path d="M119 63A28.4 28.4 0 0 1 107 14M97 27L91 25M99 19L94 16" fill="none" stroke="#eac67f" stroke-width="1"/>
+<path d="M116 5C98 40 154 39 132 71C148 38 91 42 116 5"/>
+</g></defs>
+<use href="#branch"/><use href="#branch" transform="translate(250 0) scale(-1 1)"/>
+<path d="M125 0L127 6L125 12L123 6ZM125 66L127 73L125 80L123 73Z"/>
+<path d="M112 15H138M112 22H138M116 29H134M115 47H135M112 54H138M113 61H137" stroke="#eac67f" stroke-width="1.5"/></svg>
