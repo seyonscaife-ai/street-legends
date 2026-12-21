@@ -1,0 +1,11 @@
+Street Legends | Made-shot audio
+User-supplied recordings, December 21, 2026. Rights remain with the respective owners.
+No public redistribution license is asserted. Audio extracts only. No video frames included.
+Cut times, input numbers and processing are recorded in scripts/make-sounds.mjs in the source release.
+01-05  export_1797854557176.mov
+06-25  v14044g50000d12srd7og65ulu3u5jgg.mp4
+26     v15044gf0000d88umkvog65ocj66cnog.mp4
+27     v12044gd0000ctejd7vog65hiihg2a70.mov
+28     v12044gd0000d6dmomnog65r5cis0n1g.mov
+29     v15044gf0000dcfismvog65odoqoc88g.mp4
+30     export_1797854023484.mov
